@@ -32,3 +32,11 @@
 - İki gerçek hesapla uçtan uca test, fiziksel telefon testi.
 - Google Play hesabı (tek seferlik 25 $), 12 kişi / 14 gün kapalı test, imzalı AAB.
 - Harita karo sağlayıcısı (OpenStreetMap ücretsiz sunucusu mağaza uygulaması için uygun değil).
+
+## 3 Aralık 2026 · Yeni canlı tasarım (B + C: "Gün Batımı Çıkartmaları")
+- Ana ekranın üstünde sarıdan mora gün batımı bandı, oturan köpek ve kedi siluetleri (özgün SVG).
+- Çıkartma tarzı: kalın kontur, sert gölge, hafif eğik kartlar, pati/kalp/kemik çıkartmaları, noktalı zemin.
+- BULDUM: mor kart, sarı yazı. Kutucuklar mercan ve lila.
+- Liste, detay, butonlar ve filtreler aynı dile uyarlandı. Açık/koyu tema, hareket azaltma desteklenir.
+- Yazı tipleri (Bricolage Grotesque, Fredoka, Nunito) uygulamanın içine gömülü; internetsiz çalışır.
+- Küçük ekranlarda (320×568, 360×640) kaydırma olmadan sığar.
