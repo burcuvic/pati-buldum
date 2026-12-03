@@ -17,7 +17,16 @@ import { createClient } from 'npm:@supabase/supabase-js@2';
 import webpush from 'npm:web-push@3.6.7';
 import { importPKCS8, SignJWT } from 'npm:jose@5';
 
-const supabase = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!, {
+// Yeni anahtar sisteminde gizli anahtar SUPABASE_SECRET_KEYS içinde gelir; eski sistemde SUPABASE_SERVICE_ROLE_KEY.
+function serverKey(): string {
+  const legacy = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY');
+  if (legacy) return legacy;
+  try {
+    const keys = JSON.parse(Deno.env.get('SUPABASE_SECRET_KEYS') || '{}');
+    return keys.default || Object.values(keys)[0] as string;
+  } catch { return ''; }
+}
+const supabase = createClient(Deno.env.get('SUPABASE_URL')!, serverKey(), {
   auth: { persistSession: false },
 });
 
