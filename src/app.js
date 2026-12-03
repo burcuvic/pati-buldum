@@ -1,5 +1,5 @@
 import {client,ensureProfile,loadPublic,publicPhoto,postPet,postSighting,updatePrivacy,myNotifications,readNotification,sightingPhoto,reportContent,blockUser,resolvePet} from './backend.js';
-import {isNative,nativePhoto,nativePosition} from './native.js';
+import {isNative,nativePhoto,nativePosition,nativeCamera} from './native.js';
 
 (()=>{'use strict';
 const byId=id=>document.getElementById(id),app=byId('app'),view=byId('appScreen'),drawer=byId('menuDrawer'),award=byId('awardDialog');
@@ -79,6 +79,8 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-acti
 drawer.addEventListener('click',e=>{if(e.target===drawer){const r=drawer.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right)drawer.close()}});
 if(window.matchMedia?.('(prefers-color-scheme: dark)').matches)app.dataset.theme='dark';
 navigate('home');
+/* Telefon uygulamasında açılışta doğrudan kamera açılır; vazgeçilirse ana ekran kalır. Web'de tarayıcılar buna izin vermez. */
+if(isNative())setTimeout(async()=>{if(session.screen!=='home')return;try{const file=await nativeCamera();await processPhoto(file)}catch{}},350);
 refreshRecords().catch(error=>notice('İlanlar yüklenemedi: '+readableError(error)));
 client.auth.getSession().then(({data})=>{if(data.session)afterAuth(data.session.user,true).catch(error=>notice(readableError(error)))});
 })();
