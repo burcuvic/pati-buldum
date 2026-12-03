@@ -1,0 +1,77 @@
+name: PAWLO Play paketi (imzalı AAB)
+# Yalnızca elle çalışır: Actions > "PAWLO Play paketi" > Run workflow.
+# Gerekli GitHub Secrets (Settings > Secrets and variables > Actions):
+#   PAWLO_UPLOAD_KEYSTORE_B64  : yükleme anahtarı dosyasının (upload.jks) base64 hâli
+#   PAWLO_KEYSTORE_PASSWORD    : anahtar deposu şifresi
+#   PAWLO_KEY_ALIAS            : anahtar adı (ör. pawlo)
+#   PAWLO_KEY_PASSWORD         : anahtar şifresi
+# Şifreler hiçbir zaman depoya veya sohbete yazılmaz.
+on:
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: 'Sürüm adı (ör. 1.0.0)'
+        required: true
+        default: '1.0.0'
+permissions:
+  contents: read
+jobs:
+  aab:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Gizli anahtarlar tanımlı mı?
+        env:
+          KS: ${{ secrets.PAWLO_UPLOAD_KEYSTORE_B64 }}
+          P1: ${{ secrets.PAWLO_KEYSTORE_PASSWORD }}
+          A: ${{ secrets.PAWLO_KEY_ALIAS }}
+          P2: ${{ secrets.PAWLO_KEY_PASSWORD }}
+        run: |
+          missing=""
+          [ -z "$KS" ] && missing="$missing PAWLO_UPLOAD_KEYSTORE_B64"
+          [ -z "$P1" ] && missing="$missing PAWLO_KEYSTORE_PASSWORD"
+          [ -z "$A" ]  && missing="$missing PAWLO_KEY_ALIAS"
+          [ -z "$P2" ] && missing="$missing PAWLO_KEY_PASSWORD"
+          if [ -n "$missing" ]; then echo "::error::Eksik GitHub Secrets:$missing"; exit 1; fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Android SDK hazırla
+        run: |
+          SDKM=$(ls -d $ANDROID_HOME/cmdline-tools/*/bin | sort -V | tail -1)/sdkmanager
+          yes | $SDKM --licenses > /dev/null || true
+          $SDKM "platforms;android-36" "build-tools;36.0.0" "platform-tools"
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
+      - run: npx cap sync android
+      - name: Yükleme anahtarını geçici dosyaya yaz
+        env:
+          KS: ${{ secrets.PAWLO_UPLOAD_KEYSTORE_B64 }}
+        run: echo "$KS" | base64 -d > "$RUNNER_TEMP/upload.jks"
+      - name: İmzalı AAB derle
+        working-directory: android
+        env:
+          PAWLO_KEYSTORE_PATH: ${{ runner.temp }}/upload.jks
+          PAWLO_KEYSTORE_PASSWORD: ${{ secrets.PAWLO_KEYSTORE_PASSWORD }}
+          PAWLO_KEY_ALIAS: ${{ secrets.PAWLO_KEY_ALIAS }}
+          PAWLO_KEY_PASSWORD: ${{ secrets.PAWLO_KEY_PASSWORD }}
+          PAWLO_VERSION_CODE: ${{ github.run_number }}
+          PAWLO_VERSION_NAME: ${{ inputs.version_name }}
+        run: |
+          chmod +x gradlew
+          ./gradlew bundleRelease --no-daemon
+      - name: Anahtar dosyasını sil
+        if: always()
+        run: rm -f "$RUNNER_TEMP/upload.jks"
+      - name: AAB'yi yükle (Actions sayfasından indirilir)
+        uses: actions/upload-artifact@v4
+        with:
+          name: PAWLO-${{ inputs.version_name }}-${{ github.run_number }}-aab
+          path: android/app/build/outputs/bundle/release/app-release.aab
+          retention-days: 30
