@@ -942,3 +942,24 @@ h1,h2,h3,.wordmark,.found-cta-text b,.page-title,.pet-heading h3,.home-tile b{fo
 [data-theme=dark] .page-title,[data-theme=dark] .back-button,[data-theme=dark] .back-button .wordmark,[data-theme=dark] h1,[data-theme=dark] h2:not(.home-how h2){color:var(--ink)}[data-theme=dark] .screen.home .home-heading{color:#24103f}
 /* anlık bildirim kartı */
 .push-card{margin-top:16px;display:grid;gap:8px}.push-card b{font-size:1rem}.push-card .button{margin-top:4px}
+
+/* v6 benzer görülmeler (önizleme) */
+.paw-marker.similar span{background:#ff7a59;color:#fff;font:800 13px/1 Nunito,system-ui;border:2px solid #fff;box-shadow:0 2px 8px #ff7a5966;display:grid;place-items:center;width:100%;height:100%;border-radius:50%}
+.map-dot.similar{background:#ff7a59}
+.similar-legend{border-bottom:0;padding-top:6px}
+.similar-intro{margin:-4px 0 12px}
+.similar-list{list-style:none;padding:0;margin:0 0 8px;display:grid;gap:10px}
+.similar-card{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:13px 14px;border:1px solid #ffd2c4;background:#fff6f2;border-radius:16px}
+[data-theme=dark] .similar-card{background:#3a2133;border-color:#5a3142}
+.similar-dot{width:12px;height:12px;border-radius:50%;background:#ff7a59;flex:0 0 auto;box-shadow:0 0 0 4px #ff7a5926}
+.similar-body{flex:1;min-width:170px}
+.similar-body b{display:block;font-size:.9rem}
+.similar-body small{display:flex;align-items:center;gap:5px;font-size:.72rem;color:var(--muted);margin-top:3px}
+.similar-lock svg{width:12px;height:12px}
+.similar-claim{border:0;border-radius:12px;background:#ff7a59;color:#fff;font-weight:800;font-size:.75rem;padding:9px 12px;min-height:40px}
+.unsure-box{margin:6px 0 12px;padding:16px;border-radius:18px;background:var(--soft);border:1px dashed #b79edb}
+.unsure-box b{font-size:.95rem}
+.unsure-box p{font-size:.8rem;line-height:1.6;color:var(--muted);margin:6px 0 12px}
+
+.species-pick{display:grid;gap:10px}.species-pick .button{justify-content:flex-start;font-size:1rem}.species-pick .button span{font-size:1.4rem}
+.similar-report{border:1px solid #ffc7b6;background:transparent;color:#b4472a;border-radius:10px;font-size:.72rem;font-weight:700;padding:6px 10px;min-height:34px}[data-theme=dark] .similar-report{color:#ffb39d;border-color:#5a3142}
