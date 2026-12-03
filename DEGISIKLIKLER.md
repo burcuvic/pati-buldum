@@ -44,3 +44,11 @@
 - Yardım edene kolaylık: 1. sayfa yalnızca dev BULDUM (dokununca kamera doğrudan açılır) + küçük "Galeriden seç". "Dostumu kaybettim", "Bir yerde gördüm", harita ve "Nasıl işler" 2. sayfada ("Diğer seçenekler").
 - Hız: açılışta karşılaştırma modeli ve son 30 ilanın fotoğraf özellikleri arka planda hazırlanır (veri tasarrufu modunda yapılmaz); fotoğraftan sonra ilanlar gereksiz yere tekrar indirilmez.
 - Koyu temada 2. sayfa başlığı ve geri oku görünürlüğü düzeltildi.
+
+## 3 Aralık 2026 · Üyeliksiz yardım + anlık bildirim
+- BULDUM → ilan seç → konum: üyelik istenmez. Kişi arka planda "misafir" olarak tanınır (Supabase anonim giriş), adı "Gizli kahraman" görünür. Misafir girişi panelde kapalıysa eski yol (kısa kayıt) devreye girer.
+- Kötüye kullanım sınırı (SQL): saatte en fazla 10 bildirim, misafirde 5. Misafirler kayıp ilanı açamaz.
+- Anlık bildirim: ilan sahibi ilan sayfasında "Bildirimleri aç" der; biri dostunu görünce telefonuna bildirim gelir. Web/iPhone (ana ekrana eklenmiş) için Web Push hazır; Android uygulama için Firebase (FCM) kodu hazır, Firebase projesi eklenince açılır.
+- Bildirime dokununca ilgili ilan açılır (?pet= bağlantısı).
+- Ana ekrana eklenebilir web uygulaması: manifest ve simgeler.
+- Yeni dosyalar: backend/migrations/2026-12-03_misafir_ve_anlik_bildirim.sql (ÇALIŞTIRILMADI), backend/functions/send-push/index.ts (YÜKLENMEDİ), src/sw.js, src/manifest.webmanifest.

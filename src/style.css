@@ -940,3 +940,5 @@ h1,h2,h3,.wordmark,.found-cta-text b,.page-title,.pet-heading h3,.home-tile b{fo
 @media(max-height:660px){.screen.home .found-cta{min-height:220px}.more-link{min-height:50px}}
 @media(prefers-reduced-motion:reduce){.more-link:active{translate:none}}
 [data-theme=dark] .page-title,[data-theme=dark] .back-button,[data-theme=dark] .back-button .wordmark,[data-theme=dark] h1,[data-theme=dark] h2:not(.home-how h2){color:var(--ink)}[data-theme=dark] .screen.home .home-heading{color:#24103f}
+/* anlık bildirim kartı */
+.push-card{margin-top:16px;display:grid;gap:8px}.push-card b{font-size:1rem}.push-card .button{margin-top:4px}
