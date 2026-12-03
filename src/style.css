@@ -919,3 +919,24 @@ h1,h2,h3,.wordmark,.found-cta-text b,.page-title,.pet-heading h3,.home-tile b{fo
 @media(max-width:350px){.home-tile{padding:10px;gap:8px}.home-tile .home-tile-icon{flex-basis:32px;width:32px;height:32px}.home-tile b{font-size:.88rem}.home-tile small{font-size:.7rem}.found-cta-text small{font-size:.82rem}}
 @media(max-height:660px){.st-bone{display:none}}
 @media(max-height:600px){.found-cta{min-height:188px}.found-cta-icon{width:76px;height:76px}.found-cta-text b{font-size:2.1rem}.home-maplink{min-height:48px}}
+/* ===== v5.2 · Şak diye BULDUM: dev kamera + küçük galeri bağlantısı ===== */
+.gallery-link{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;margin-top:12px;border:0;background:none;color:var(--ink);font:inherit;font-size:.92rem;font-weight:600;cursor:pointer}
+.gallery-link svg{width:20px;height:20px;color:var(--purple)}
+.gallery-link b{color:var(--purple);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}
+.gallery-link:focus-visible{outline:3px solid #9568d0;outline-offset:2px;border-radius:12px}
+.gallery-link+.home-actions{margin-top:6px}
+@media(max-height:660px){.gallery-link{margin-top:6px;min-height:44px;font-size:.86rem}}
+@media(max-height:600px){.found-cta{min-height:168px;padding:12px}.gallery-link{margin-top:2px}.home-tile{padding:9px 10px}}
+/* ===== v5.3 · 1. sayfa yalnızca BULDUM; diğer işlemler 2. sayfada ===== */
+.screen.home{display:flex;flex-direction:column;min-height:calc(100dvh - 68px)}
+.screen.home .found-cta{min-height:clamp(250px,46dvh,430px)}
+.more-link{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:56px;margin-top:auto;padding:12px 16px;border:2.5px solid var(--stroke);border-radius:18px;background:var(--paper);box-shadow:var(--hard);color:var(--ink);font:inherit;font-size:.95rem;font-weight:600;text-align:left;cursor:pointer}
+.more-link b{color:var(--purple)}
+.more-link svg{width:20px;height:20px;flex:0 0 20px}
+.more-link:active{translate:3px 3px;box-shadow:1px 1px 0 var(--stroke)}
+.more-link:focus-visible{outline:3px solid #9568d0;outline-offset:3px}
+.screen.home .gallery-link{margin-bottom:14px}
+.screen.home .home-note{margin-top:12px}
+@media(max-height:660px){.screen.home .found-cta{min-height:220px}.more-link{min-height:50px}}
+@media(prefers-reduced-motion:reduce){.more-link:active{translate:none}}
+[data-theme=dark] .page-title,[data-theme=dark] .back-button,[data-theme=dark] .back-button .wordmark,[data-theme=dark] h1,[data-theme=dark] h2:not(.home-how h2){color:var(--ink)}[data-theme=dark] .screen.home .home-heading{color:#24103f}

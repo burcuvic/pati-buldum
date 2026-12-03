@@ -41,3 +41,6 @@
 - Yazı tipleri (Bricolage Grotesque, Fredoka, Nunito) uygulamanın içine gömülü; internetsiz çalışır.
 - Küçük ekranlarda (320×568, 360×640) kaydırma olmadan sığar.
 - Açılış ekranında dev BULDUM alanı: büyük kamera simgesi, kullanıcı kendi dokunur (kamera kendiliğinden açılmaz). Diğer işlemler altta küçük kartlar.
+- Yardım edene kolaylık: 1. sayfa yalnızca dev BULDUM (dokununca kamera doğrudan açılır) + küçük "Galeriden seç". "Dostumu kaybettim", "Bir yerde gördüm", harita ve "Nasıl işler" 2. sayfada ("Diğer seçenekler").
+- Hız: açılışta karşılaştırma modeli ve son 30 ilanın fotoğraf özellikleri arka planda hazırlanır (veri tasarrufu modunda yapılmaz); fotoğraftan sonra ilanlar gereksiz yere tekrar indirilmez.
+- Koyu temada 2. sayfa başlığı ve geri oku görünürlüğü düzeltildi.
