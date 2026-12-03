@@ -1,5 +1,5 @@
 import { createClient } from 'npm:@supabase/supabase-js@2.119.0';
-const allowed=new Set(['https://buldum-app.vercel.app','https://localhost','http://localhost','capacitor://localhost']);
+const allowed=new Set(['https://buldum-app.vercel.app','https://burcuvic.github.io','https://localhost','http://localhost','capacitor://localhost']);
 Deno.serve(async(req:Request)=>{
  const origin=req.headers.get('origin')||'';
  const headers={'Content-Type':'application/json','Access-Control-Allow-Origin':allowed.has(origin)?origin:'https://buldum-app.vercel.app','Access-Control-Allow-Headers':'authorization, x-client-info, apikey, content-type','Access-Control-Allow-Methods':'POST, OPTIONS','Vary':'Origin'};
