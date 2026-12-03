@@ -6,7 +6,7 @@ on:
   push:
     branches: [main, pawlo-v3]
 permissions:
-  contents: read
+  contents: write
 jobs:
   apk:
     runs-on: ubuntu-latest
@@ -44,3 +44,12 @@ jobs:
           name: pawlo-test-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 14
+      - name: APK'yı test sürümü (pre-release) olarak yayımla
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk PAWLO-test.apk
+          gh release create "pawlo-test-${GITHUB_RUN_NUMBER}" PAWLO-test.apk \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease \
+            --title "PAWLO test APK #${GITHUB_RUN_NUMBER}" \
+            --notes "Otomatik derlenen test (debug) paketi. Play Store sürümü değildir."
