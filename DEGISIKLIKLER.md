@@ -40,4 +40,4 @@
 - Liste, detay, butonlar ve filtreler aynı dile uyarlandı. Açık/koyu tema, hareket azaltma desteklenir.
 - Yazı tipleri (Bricolage Grotesque, Fredoka, Nunito) uygulamanın içine gömülü; internetsiz çalışır.
 - Küçük ekranlarda (320×568, 360×640) kaydırma olmadan sığar.
-- Telefon uygulaması açılınca doğrudan kamera açılır (Vazgeç denirse ana ekran gelir). Galeriden seçme BULDUM butonunda durur. Web'de tarayıcılar kamerayı kendiliğinden açmaya izin vermediği için ana ekran gösterilir.
+- Açılış ekranında dev BULDUM alanı: büyük kamera simgesi, kullanıcı kendi dokunur (kamera kendiliğinden açılmaz). Diğer işlemler altta küçük kartlar.
