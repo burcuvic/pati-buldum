@@ -1,0 +1,16 @@
+{
+  "name": "PAWLO · Kayıp patimi bul",
+  "short_name": "PAWLO",
+  "description": "Kayıp kedi ve köpeklerin bulunmasına yardım et. Gördüğün dostun fotoğrafını çek, benzer kayıp ilanlarını gör.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f1ff",
+  "theme_color": "#ffd84d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
