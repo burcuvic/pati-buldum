@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PAWLO · Açılış ekranı anketi</title>
+<meta name="description" content="PAWLO'nun açılış ekranı için en beğendiğin tasarımı seç.">
+<meta property="og:title" content="PAWLO · Hangi tasarım?">
+<meta property="og:description" content="Kayıp dost bulma uygulaması PAWLO'nun açılış ekranını birlikte seçelim. Tek dokunuşla oy ver.">
+<meta property="og:image" content="https://buldum-app.vercel.app/anket/img/09.jpg">
+<link rel="icon" href="icon-192.png">
+<style>
+@font-face{font-family:B;font-weight:800;src:url(fonts/bricolage-grotesque-latin-800-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:B;font-weight:800;src:url(fonts/bricolage-grotesque-latin-ext-800-normal.woff2) format('woff2');unicode-range:U+0100-02AF}
+@font-face{font-family:N;font-weight:700;src:url(fonts/nunito-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:N;font-weight:700;src:url(fonts/nunito-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02AF}
+@font-face{font-family:N;font-weight:800;src:url(fonts/nunito-latin-800-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:N;font-weight:800;src:url(fonts/nunito-latin-ext-800-normal.woff2) format('woff2');unicode-range:U+0100-02AF}
+:root{--p:#5b23d0;--ink:#24103f;--y:#ffd84d;--c:#ff7a59;--soft:#f6f0ff;--muted:#5d4f75}
+*{box-sizing:border-box}
+body{margin:0;font:700 15px/1.5 N,system-ui,sans-serif;color:var(--ink);background:#fff}
+header{background:linear-gradient(170deg,#ffd84d 0%,#ffb04f 30%,#ff7a59 58%,#c04fd0 85%,#6a2fc0 100%);color:#fff;padding:22px 18px 26px}
+.brand{display:flex;align-items:center;gap:10px;font:800 18px B;letter-spacing:3px;color:var(--ink)}
+.brand img{width:34px;height:34px;border-radius:10px}
+h1{font:800 clamp(26px,6vw,38px)/1.1 B;margin:16px 0 6px;letter-spacing:-.5px}
+header p{margin:0;max-width:560px;font-size:15px}
+main{max-width:1100px;margin:0 auto;padding:18px 14px 140px}
+.group{font:800 17px B;color:var(--p);margin:22px 4px 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.card{position:relative;border-radius:18px;background:var(--soft);padding:8px 8px 10px;cursor:pointer;transition:transform .15s,box-shadow .15s;border:3px solid transparent}
+.card img{width:100%;aspect-ratio:390/844;object-fit:cover;border-radius:12px;display:block;background:#eee}
+.card .t{display:flex;align-items:center;gap:6px;margin-top:8px;font:800 13.5px N}
+.card .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--p);color:#fff;display:grid;place-items:center;font:800 12px N}
+.card .zoom{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;border:0;background:#ffffffe6;color:var(--ink);font:800 16px N;display:grid;place-items:center;cursor:zoom-in}
+.card.sel{border-color:var(--c);background:#fff1ec;transform:translateY(-3px);box-shadow:0 10px 24px #ff7a5933}
+.card.sel .n{background:var(--c)}
+.card.cur .t small{display:block;color:var(--muted);font-weight:700;font-size:11.5px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fffffff2;backdrop-filter:blur(8px);border-top:1px solid #eadff8;padding:12px 14px calc(12px + env(safe-area-inset-bottom));display:flex;gap:12px;align-items:center;justify-content:center}
+.bar span{font:800 14px N;color:var(--muted)}
+.bar button{border:0;border-radius:16px;background:var(--p);color:#fff;font:800 16px N;padding:14px 22px;min-height:52px;cursor:pointer}
+.bar button:disabled{background:#c9bce6;cursor:default}
+.res{max-width:620px;margin:0 auto}
+.row{display:grid;grid-template-columns:54px 1fr;gap:12px;align-items:center;margin:10px 0}
+.row img{width:54px;border-radius:8px}
+.row .l{display:flex;justify-content:space-between;font:800 14px N}
+.track{height:14px;border-radius:8px;background:var(--soft);overflow:hidden;margin-top:5px}
+.fill{height:100%;background:linear-gradient(90deg,#ffd84d,#ff7a59,#c04fd0);border-radius:8px}
+.row.mine .l{color:var(--c)}
+.note{font-size:13px;color:var(--muted);text-align:center;margin-top:20px}
+.lb{position:fixed;inset:0;background:#170b2bee;display:none;align-items:center;justify-content:center;z-index:9;padding:20px}
+.lb.on{display:flex}.lb img{max-height:92vh;max-width:92vw;border-radius:18px}
+.lb button{position:absolute;top:16px;right:16px;border:0;border-radius:50%;width:44px;height:44px;font:800 22px N;background:#fff;cursor:pointer}
+.err{color:#b4472a;text-align:center;font-weight:800}
+</style></head><body>
+<header><div class="brand"><img src="icon-192.png" alt="">PAWLO</div>
+<h1>Hangi açılış ekranı?</h1>
+<p>PAWLO, kayıp kedi ve köpekleri bulmaya yardım eden bir uygulama. Açılış ekranı için 10 yeni tasarım hazırladık. <b>En çok beğendiğini seç</b>, alttan "Oyumu gönder"e dokun. Görseli büyütmek için 🔍.</p></header>
+<main id="app"></main>
+<div class="bar" id="bar"><span id="pick">Bir tasarım seç</span><button id="send" disabled>Oyumu gönder</button></div>
+<div class="lb" id="lb"><button aria-label="Kapat">×</button><img alt=""></div>
+<script>
+const URL_='https://audwschlqoatedhxmdec.supabase.co/rest/v1/',KEY='sb_publishable_6uwgUkxYU6bWZFszcEfwzA_7t_9UVbA',POLL='acilis-2026-12';
+const O=[[0,'Şu anki tasarım','Karşılaştırma için'],[1,'Sade Çıkartma'],[2,'Ufuktaki Düğme'],[3,'Başparmak Çıkartma'],[4,'Eğik Çıkartma'],[5,'Gece Çıkartma'],[6,'Günbatımı Ufku'],[7,'Tam Günbatımı'],[8,'Başparmak'],[9,'Batan Güneş'],[10,'Açık Mor']];
+const img=i=>'img/'+String(i).padStart(2,'0')+'.jpg';
+const app=document.getElementById('app'),send=document.getElementById('send'),pick=document.getElementById('pick'),bar=document.getElementById('bar'),lb=document.getElementById('lb');
+let sel=null;
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+let voter=store('pawlo-anket-id');if(!voter){voter=(crypto.randomUUID?crypto.randomUUID():String(Math.random()).slice(2)+Date.now()).replace(/-/g,'');store('pawlo-anket-id',voter)}
+const card=([i,n,s])=>'<div class="card'+(i===0?' cur':'')+'" data-i="'+i+'" role="button" tabindex="0" aria-label="'+i+'. '+n+'"><img loading="lazy" src="'+img(i)+'" alt="'+n+'"><button class="zoom" data-z="'+i+'" aria-label="Büyüt">🔍</button><div class="t"><span class="n">'+(i===0?'★':i)+'</span><span>'+n+(s?'<small>'+s+'</small>':'')+'</span></div></div>';
+function renderPick(){
+ app.innerHTML='<div class="group">Şu anki tasarım</div><div class="grid">'+card(O[0])+'</div><div class="group">A · Mevcut tarzda (çıkartma + gün batımı)</div><div class="grid">'+O.slice(1,6).map(card).join('')+'</div><div class="group">B · Mor + günbatımı (en sade)</div><div class="grid">'+O.slice(6).map(card).join('')+'</div>';
+}
+async function results(mine){
+ bar.style.display='none';window.scrollTo(0,0);
+ app.innerHTML='<p class="note">Sonuçlar yükleniyor…</p>';
+ try{
+  const r=await fetch(URL_+'rpc/design_poll_results',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({p:POLL})});
+  if(!r.ok)throw 0;const rows=await r.json();const m={};let tot=0;rows.forEach(x=>{m[x.choice]=Number(x.votes);tot+=Number(x.votes)});
+  const list=O.map(o=>[o,m[o[0]]||0]).sort((a,b)=>b[1]-a[1]);
+  app.innerHTML='<div class="res"><h2 style="font:800 24px B;margin:6px 0 4px">'+(mine!=null?'Teşekkürler! 🐾':'Sonuçlar')+'</h2><p style="margin:0 0 14px;color:var(--muted)">Toplam <b>'+tot+'</b> oy'+(mine!=null?' · Senin oyun: <b>'+(mine===0?'Şu anki tasarım':mine+'. '+O[mine][1])+'</b>':'')+'</p>'+list.map(([o,v])=>'<div class="row'+(o[0]===mine?' mine':'')+'"><img src="'+img(o[0])+'" alt=""><div><div class="l"><span>'+(o[0]===0?'★ ':o[0]+'. ')+o[1]+'</span><span>'+v+' oy · %'+(tot?Math.round(v*100/tot):0)+'</span></div><div class="track"><div class="fill" style="width:'+(tot?v*100/tot:0)+'%"></div></div></div></div>').join('')+'<p class="note">Bağlantıyı paylaş, daha çok kişi oy versin.</p></div>';
+ }catch(e){app.innerHTML='<p class="err">Sonuçlar şu an yüklenemedi. Biraz sonra tekrar dene.</p>'}
+}
+app.addEventListener('click',e=>{
+ const z=e.target.closest('[data-z]');if(z){lb.querySelector('img').src=img(+z.dataset.z);lb.classList.add('on');return}
+ const c=e.target.closest('.card');if(!c)return;
+ document.querySelectorAll('.card.sel').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');sel=+c.dataset.i;
+ pick.textContent='Seçimin: '+(sel===0?'Şu anki tasarım':sel+'. '+O[sel][1]);send.disabled=false;
+});
+app.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('card')){e.preventDefault();e.target.click()}});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+send.addEventListener('click',async()=>{
+ if(sel==null)return;send.disabled=true;send.textContent='Gönderiliyor…';
+ try{
+  const r=await fetch(URL_+'design_poll_votes',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({poll:POLL,choice:sel,voter})});
+  if(r.status===409){store('pawlo-anket-oy',store('pawlo-anket-oy')||String(sel));return results(Number(store('pawlo-anket-oy')))}
+  if(!r.ok)throw 0;store('pawlo-anket-oy',String(sel));results(sel);
+ }catch(e){send.disabled=false;send.textContent='Oyumu gönder';pick.textContent='Gönderilemedi, tekrar dene.'}
+});
+const prev=store('pawlo-anket-oy');
+if(new URLSearchParams(location.search).has('sonuc'))results(prev!=null?Number(prev):null);
+else if(prev!=null)results(Number(prev));else renderPick();
+</script>
+</body></html>
