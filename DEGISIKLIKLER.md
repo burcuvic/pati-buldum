@@ -52,3 +52,7 @@
 - Bildirime dokununca ilgili ilan açılır (?pet= bağlantısı).
 - Ana ekrana eklenebilir web uygulaması: manifest ve simgeler.
 - Yeni dosyalar: backend/migrations/2026-12-03_misafir_ve_anlik_bildirim.sql (ÇALIŞTIRILMADI), backend/functions/send-push/index.ts (YÜKLENMEDİ), src/sw.js, src/manifest.webmanifest.
+
+## 23 Aralık 2026 · Yeni açılış ekranı: Ufuktaki Düğme
+- Tasarım anketini kazanan 2 numara (12 oyun 9'u) uygulandı: gün batımı arka planı, ortada yuvarlak BULDUM düğmesi, altta "Galeriden seç" ve "İlan ver".
+- "İlan ver" doğrudan kayıp ilanı formuna gider. "Diğer seçenekler" sayfası menüye taşındı.
