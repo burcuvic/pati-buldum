@@ -56,3 +56,11 @@
 ## 23 Aralık 2026 · Yeni açılış ekranı: Ufuktaki Düğme
 - Tasarım anketini kazanan 2 numara (12 oyun 9'u) uygulandı: gün batımı arka planı, ortada yuvarlak BULDUM düğmesi, altta "Galeriden seç" ve "İlan ver".
 - "İlan ver" doğrudan kayıp ilanı formuna gider. "Diğer seçenekler" sayfası menüye taşındı.
+
+## 23 Aralık 2026 · Play Store hazırlığı
+- Harita OpenFreeMap'e taşındı (anahtarsız, ticari kullanıma açık). WebGL olmayan telefonda OpenStreetMap yedeği açılır.
+- Kullanım Koşulları sayfası; üyelikte 18 yaş ve koşul onayı zorunlu, misafir bildiriminde bilgilendirme.
+- Gizlilik metni güncellendi (misafir kimliği, bildirim aboneliği, harita). Ad, adres ve destek e-postası hâlâ boş; dolmadan Play paketi derlenmez.
+- "Gizlilik ve veriler" ekranındaki bağlantılar GitHub Pages'te de açılıyor.
+- Supabase uyanık tutma görevi her gün çalışır.
+- Mağaza metinleri, görseller ve form yanıtları: `magaza/`.

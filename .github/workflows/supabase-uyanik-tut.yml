@@ -1,11 +1,11 @@
 # PAWLO · Supabase'i uyanık tut (ücretsiz)
 # Ücretsiz planda proje 7 gün hareketsiz kalırsa durur.
-# Bu görev 3 günde bir veritabanına küçük bir okuma isteği atar.
+# Bu görev her gün veritabanına küçük bir okuma isteği atar.
 # Kullanılan anahtar, uygulamada zaten açık olan "publishable" anahtardır; gizli değildir.
 name: Supabase uyanık tut
 on:
   schedule:
-    - cron: '17 6 */3 * *'
+    - cron: '17 6 * * *'
   workflow_dispatch:
 permissions:
   contents: read

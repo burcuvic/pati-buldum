@@ -991,3 +991,7 @@ h1,h2,h3,.wordmark,.found-cta-text b,.page-title,.pet-heading h3,.home-tile b{fo
 @media(max-height:660px){.hz-ground{padding-bottom:max(10px,env(safe-area-inset-bottom))}}
 @media(prefers-reduced-motion:no-preference){.hz-sun{animation:hzSun 1s ease-out both}@keyframes hzSun{from{transform:translateY(30px);opacity:0}}}
 @media(prefers-reduced-motion:reduce){.hz-found:active{transform:none}}
+
+/* harita zemini (OpenFreeMap) */
+.leaflet-gl-layer.maplibregl-map{position:absolute}.leaflet-gl-layer .maplibregl-canvas{position:absolute;left:0;top:0}
+.check-row a{color:var(--purple)}[data-theme=dark] .check-row a{color:#d9c2ff}
