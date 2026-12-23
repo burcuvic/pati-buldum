@@ -963,3 +963,31 @@ h1,h2,h3,.wordmark,.found-cta-text b,.page-title,.pet-heading h3,.home-tile b{fo
 
 .species-pick{display:grid;gap:10px}.species-pick .button{justify-content:flex-start;font-size:1rem}.species-pick .button span{font-size:1.4rem}
 .similar-report{border:1px solid #ffc7b6;background:transparent;color:#b4472a;border-radius:10px;font-size:.72rem;font-weight:700;padding:6px 10px;min-height:34px}[data-theme=dark] .similar-report{color:#ffb39d;border-color:#5a3142}
+
+/* ===== v7 · Ufuktaki Düğme: anketi kazanan açılış ekranı (2 numara) ===== */
+#app:has(.screen.home){--hz-ink:#24103f;--hz-land:#3a1677;background:linear-gradient(180deg,#ffd84d 0%,#ffb04f 22%,#ff7a59 44%,#c04fd0 62%,#9a3fc4 70%)}
+[data-theme=dark]#app:has(.screen.home){background:linear-gradient(180deg,#f5c33c 0%,#f29a3f 22%,#e5644a 44%,#a53db6 62%,#7f32a6 70%)}
+#app:has(.screen.home) .topbar,[data-theme=dark]#app:has(.screen.home) .topbar{background:none}
+#app:has(.screen.home) .mini-paw{color:#5b23d0;background:radial-gradient(circle,#fff 0 56%,var(--hz-ink) 58% 63%,#ffd84d 65%);border:2.5px solid var(--hz-ink);border-radius:13px;box-shadow:none;transform:none}
+#app:has(.screen.home) .mini-paw svg{width:19px;height:19px}
+.screen.home{--d:min(66vw,34dvh,280px);min-height:calc(100dvh - 64px - env(safe-area-inset-top));padding:0}
+.screen.home .home-heading{max-width:none;margin:10px 24px 0;text-align:center;text-wrap:balance;font-size:clamp(1.6rem,min(8vw,4.4dvh),2.1rem);line-height:1.08;color:#24103f}
+.hz-stage{position:relative;z-index:2;width:var(--d);margin:clamp(14px,4.4dvh,40px) auto 0}
+.hz-found{display:flex;flex-direction:column;align-items:center;justify-content:center;width:var(--d);height:var(--d);padding:0;border:3px solid var(--hz-ink);border-radius:50%;background:#ffd84d;color:var(--hz-ink);box-shadow:0 9px 0 var(--hz-ink)}
+.hz-found:hover{background:#ffdf6b}
+.hz-found:active{transform:translateY(6px);box-shadow:0 3px 0 var(--hz-ink)}
+.hz-found:focus-visible{outline:4px solid #fff;outline-offset:3px}
+.hz-camera{line-height:0}.hz-camera svg{width:calc(var(--d)*.25);height:calc(var(--d)*.25)}
+.hz-found b{margin-top:calc(var(--d)*.05);font:800 calc(var(--d)*.185)/1 "Bricolage Grotesque",Nunito,system-ui,sans-serif;letter-spacing:.5px}
+.hz-found small{margin-top:calc(var(--d)*.05);font-size:max(.78rem,calc(var(--d)*.053));font-weight:700;color:#5a3d2c}
+.hz-heart{position:absolute;z-index:1;left:calc(var(--d)*-.2);top:calc(var(--d)*.17);width:calc(var(--d)*.18);color:var(--hz-ink);transform:rotate(-12deg)}
+.hz-scene{display:block;width:100%;height:auto;margin-top:-9%;flex:none}
+.hz-ground{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;margin-top:-1px;padding:8px 18px max(28px,env(safe-area-inset-bottom));background:var(--hz-land)}
+.hz-link{min-height:44px;padding:6px 12px;border:0;background:none;color:#d9c9f5;font-size:.92rem;font-weight:700}
+.hz-link b{color:#ffd84d;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+.hz-gallery{font-size:1.02rem}
+.hz-link:focus-visible{outline:3px solid #ffd84d;outline-offset:0;border-radius:12px}
+@media(max-width:600px){body:has(.screen.home){background:#ffd84d}body:has([data-theme=dark] .screen.home){background:#f5c33c}}
+@media(max-height:660px){.hz-ground{padding-bottom:max(10px,env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:no-preference){.hz-sun{animation:hzSun 1s ease-out both}@keyframes hzSun{from{transform:translateY(30px);opacity:0}}}
+@media(prefers-reduced-motion:reduce){.hz-found:active{transform:none}}
