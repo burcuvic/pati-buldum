@@ -1,11 +1,11 @@
-// Pati Buldum service worker: yalnızca anlık bildirimleri gösterir ve dokununca uygulamayı açar.
+// PATİZ service worker: yalnızca anlık bildirimleri gösterir ve dokununca uygulamayı açar.
 // Önbellekleme yapmaz; uygulama her zaman güncel sürümden yüklenir.
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener('push', (event) => {
   let data = {};
   try { data = event.data ? event.data.json() : {}; } catch { data = { body: event.data && event.data.text() }; }
-  const title = data.title || 'Pati Buldum';
+  const title = data.title || 'PATİZ';
   event.waitUntil(self.registration.showNotification(title, {
     body: data.body || 'Yeni bir görme bildirimi var.',
     icon: 'icon-192.png',
