@@ -41,6 +41,7 @@ Fotoğraf sıralaması genel görsel benzerliğe dayanır; kesin kimlik tespiti 
 
 **Görseller:** `one-cikan-gorsel.png` (1024×500), `ekran-1.png` … `ekran-3.png`, simge: `src/icon-512.png`
 
+**Geliştirici:** TOBU Studios · **Destek e-postası:** tobustudios@gmail.com
 **Gizlilik politikası:** https://burcuvic.github.io/pati-buldum/gizlilik.html
 **Hesap silme:** https://burcuvic.github.io/pati-buldum/hesap-silme.html
 
