@@ -64,3 +64,8 @@
 - "Gizlilik ve veriler" ekranındaki bağlantılar GitHub Pages'te de açılıyor.
 - Supabase uyanık tutma görevi her gün çalışır.
 - Mağaza metinleri, görseller ve form yanıtları: `magaza/`.
+
+## 24 Aralık 2026 · Yeni ad: Pati Buldum
+- Uygulama adı PAWLO'dan Pati Buldum'a, teknik kimlik `app.pawlo.mobile`'dan `com.tobustudios.patibuldum`'a geçti (Android ve iOS). Geliştirici: TOBU Studios.
+- Eski test sürümü telefonda ayrı uygulama olarak kalır; silinmelidir.
+- `PAWLO_*` GitHub gizli anahtar adları ve veritabanının iç adı aynı kaldı; kullanıcı görmez.

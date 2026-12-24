@@ -1,10 +1,10 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace = "app.pawlo.mobile"
+    namespace = "com.tobustudios.patibuldum"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "app.pawlo.mobile"
+        applicationId "com.tobustudios.patibuldum"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode((System.getenv('PAWLO_VERSION_CODE') ?: '1') as int)
@@ -16,7 +16,7 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
-    // Play imzası: yalnızca GitHub "PAWLO Play paketi" işi ortam değişkenlerini verdiğinde kullanılır.
+    // Play imzası: yalnızca GitHub "Pati Buldum Play paketi" işi ortam değişkenlerini verdiğinde kullanılır.
     // Anahtar ve şifreler depoda DEĞİL, GitHub Secrets'ta durur.
     signingConfigs {
         release {

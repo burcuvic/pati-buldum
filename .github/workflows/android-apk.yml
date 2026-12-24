@@ -1,4 +1,4 @@
-name: PAWLO test APK
+name: Pati Buldum test APK
 # Her main güncellemesinde ve elle (Actions > Run workflow) test APK'sı derler.
 # Bu bir debug/test paketidir; Play Store'a gönderilmez. İmza anahtarı gerekmez.
 on:
@@ -48,8 +48,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cp android/app/build/outputs/apk/debug/app-debug.apk PAWLO-test.apk
-          gh release create "pawlo-test-${GITHUB_RUN_NUMBER}" PAWLO-test.apk \
+          cp android/app/build/outputs/apk/debug/app-debug.apk PatiBuldum-test.apk
+          gh release create "pawlo-test-${GITHUB_RUN_NUMBER}" PatiBuldum-test.apk \
             --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease \
-            --title "PAWLO test APK #${GITHUB_RUN_NUMBER}" \
+            --title "Pati Buldum test APK #${GITHUB_RUN_NUMBER}" \
             --notes "Otomatik derlenen test (debug) paketi. Play Store sürümü değildir."

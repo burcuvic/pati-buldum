@@ -1,10 +1,10 @@
-# PAWLO · Mobil beta kaynak projesi
+# Pati Buldum · Mobil beta kaynak projesi
 
 Sarı/mor arayüz, gerçek OpenStreetMap haritası, Supabase üyelik/veritabanı/depolama ve Capacitor Android/iOS projeleri.
 
 ## Bu aşamada tamamlananlar
 
-- `burcuvic's Org` içinde ayrı `pawlo` projesi: `audwschlqoatedhxmdec`, Frankfurt.
+- `burcuvic's Org` içinde ayrı `pawlo` projesi (veritabanının iç adı): `audwschlqoatedhxmdec`, Frankfurt.
 - Kalıcı ilan, fotoğraf, görülme noktası, profil görünürlük tercihi, rütbe sayacı ve uygulama içi sahip bildirimleri.
 - E-posta/şifre ile üyelik ve giriş; doğrulanmamış e-postayı doğrulanmış kabul eden bir kestirme yoktur.
 - Özel profil bilgilerine yalnızca hesabın sahibi erişir. Topluluğa yalnızca izin verilen ad veya “Gizli kahraman” gösterilir.
@@ -12,7 +12,7 @@ Sarı/mor arayüz, gerçek OpenStreetMap haritası, Supabase üyelik/veritabanı
 - İki fotoğrafla ilan açma, haritadan/GPS ile konum seçme, kayıp ilanını yuvasına döndü olarak kapatma.
 - İçerik bildirme ve kullanıcı gizleme; hesap ve dosyaları silme Edge Function'ı.
 - Cihaz üzerinde MobileNet v2 genel görsel özellikleriyle benzer ilan sıralama. Bu bir hayvan kimlik modeli değildir. Yüzde eşleşme olasılığı üretilmez; kullanıcı gördüğü köpeği seçer.
-- Android ve iOS yerel kamera/konum eklentileri, izin açıklamaları, PAWLO uygulama ikonu ve açılış görselleri.
+- Android ve iOS yerel kamera/konum eklentileri, izin açıklamaları, Pati Buldum uygulama ikonu ve açılış görselleri.
 
 ## Doğrulamalar
 
@@ -45,7 +45,7 @@ npm run build
 npx cap sync
 ```
 
-`dist/` statik web dağıtımının tamamıdır. Android Studio'da `android/`, Xcode'da `ios/App/App.xcodeproj` açılır. Paket kimliği taslağı `app.pawlo.mobile`; mağaza kayıtları oluşturulmadan önce kimlik kararı kesinleştirilmelidir.
+`dist/` statik web dağıtımının tamamıdır. Android Studio'da `android/`, Xcode'da `ios/App/App.xcodeproj` açılır. Paket kimliği taslağı `com.tobustudios.patibuldum`; mağaza kayıtları oluşturulmadan önce kimlik kararı kesinleştirilmelidir.
 
 `src/config.js` yalnızca istemci için yayımlanabilir Supabase anahtarı içerir; servis rolü anahtarı içermez. Hesap silme fonksiyonu kendi JWT/kullanıcı doğrulamasını ve şifreyle yeniden doğrulamayı yapar. Fonksiyon ortamındaki servis rolü anahtarı istemciye gönderilmez.
 

@@ -1,4 +1,4 @@
-package app.pawlo.mobile;
+package com.tobustudios.patibuldum;
 
 import com.getcapacitor.BridgeActivity;
 

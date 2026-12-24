@@ -30,7 +30,7 @@ form.addEventListener('submit', async (event) => {
     if (error) throw error;
     await client.auth.signOut().catch(() => {});
     form.reset();
-    document.getElementById('formCard').innerHTML = '<h2 style="margin-top:0">Hesabın silindi</h2><p class="ok">Hesabın ve sana ait tüm veriler kalıcı olarak silindi. PAWLO’yu kullandığın için teşekkürler.</p>';
+    document.getElementById('formCard').innerHTML = '<h2 style="margin-top:0">Hesabın silindi</h2><p class="ok">Hesabın ve sana ait tüm veriler kalıcı olarak silindi. Pati Buldum’u kullandığın için teşekkürler.</p>';
   } catch {
     await client.auth.signOut().catch(() => {});
     show('Hesap şu an silinemedi. Bağlantını kontrol edip tekrar dene ya da destek adresine yaz.');
