@@ -84,3 +84,9 @@
 - Emoji madalyalar yerine bronz, gümüş, altın pati rozetleri. İlan kartında koordinat yerine "Son iz: 3 saat önce".
 - Koyu temada görünmeyen yazılar düzeltildi. Gizlilik, koşullar ve hesap silme sayfaları uygulamayla aynı görünüme geçti.
 - Yeni uygulama simgesi (uyarlanabilir ve tek renkli sürümüyle) ve açılış görseli: `node scripts/brand-native.cjs`.
+
+## 24 Aralık 2026 · v9 Yeni logo ve gün batımı manzarası
+- Logo: kalpli pati amblemi ve "patiz" yazısı. Açık ve koyu zemin için iki sürümü `src/img`, asılları `resources/brand` içinde.
+- Açılış ekranı göl kenarındaki gün batımı manzarası oldu; BULDUM, Galeriden seç ve İlan ver gerçek düğmelerdir.
+- Bütün ekranlar ve yasal sayfalar gün batımı renklerine geçti; başlık yazı tipi Grandstander (SIL OFL).
+- Simge, açılış ve mağaza kapağı yeni logoyla üretildi: `node scripts/brand-native.cjs`.
