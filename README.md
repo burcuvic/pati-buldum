@@ -24,7 +24,7 @@ Sarı/mor arayüz, gerçek OpenStreetMap haritası, Supabase üyelik/veritabanı
 
 ## Yayın öncesi açık kalanlar
 
-1. Supabase panelinde Authentication → URL Configuration: Site URL `https://buldum-app.vercel.app`; izin verilen yönlendirme `https://buldum-app.vercel.app/`.
+1. Supabase panelinde Authentication → URL Configuration: Site URL ve izin verilen yönlendirme `https://burcuvic.github.io/pati-buldum/`.
 2. Authentication → Email/SMTP: kullanıcılara doğrulama e-postası gönderebilen bir gönderici yapılandırılmalı. Varsayılan e-posta servisi genel kullanıma uygun teslimat garantisi vermez ve alıcı kısıtları olabilir. Panel bu oturumda giriş ekranında kaldığı için bu ayarlar değiştirilmedi.
 3. Gerçek e-posta doğrulama → giriş → iki fotoğrafla ilan → ikinci hesapla görülme → sahip bildirimi → hesap silme akışı iki test hesabıyla tamamlanmalı. Şu ana kadar gerçek kişilere test e-postası gönderilmedi.
 4. Gizlilik metnine veri sorumlusu iletişim adresi ve içerik bildirimlerini inceleme/destek iletişim bilgisi eklenmeli. Mevcut sayfa uygulamanın veri kullanımını açıklar; hukuk incelemesi yapıldığı iddia edilmez.

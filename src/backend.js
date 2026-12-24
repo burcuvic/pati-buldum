@@ -1,8 +1,14 @@
 import { createClient } from '@supabase/supabase-js';
-import { supabaseUrl,publishableKey } from './config.js';
+import { supabaseUrl,publishableKey,authRedirect } from './config.js';
+// E-postadaki bağlantıdan gelindiyse türü (signup, recovery) veya hatası; Supabase adresi temizlemeden önce okunur
+const linkParams=new URLSearchParams(location.hash.slice(1));
+export const authLink={type:linkParams.get('type'),error:linkParams.get('error_code')||linkParams.get('error')};
 export const client=createClient(supabaseUrl,publishableKey,{auth:{persistSession:true,storageKey:'pawlo-auth',detectSessionInUrl:true,autoRefreshToken:true}});
 const take=({data,error})=>{if(error)throw error;return data};
 export async function ensureProfile(user){const guest=!!user.is_anonymous;let profile=take(await client.from('profiles').select('*').eq('user_id',user.id).maybeSingle());if(!profile)profile=take(await client.from('profiles').insert({user_id:user.id,full_name:guest?'Gizli kahraman':String(user.user_metadata?.full_name||'Pati Dostu').slice(0,60),show_name:guest?false:user.user_metadata?.show_name!==false}).select().single());const hero=take(await client.from('heroes').select('*').eq('user_id',user.id).single());return {id:user.id,label:profile.full_name,public:profile.show_name,count:hero.report_count,email:user.email,guest}}
+export async function sendPasswordReset(email){const {error}=await client.auth.resetPasswordForEmail(email,{redirectTo:authRedirect});if(error)throw error}
+export async function resendConfirmation(email){const {error}=await client.auth.resend({type:'signup',email,options:{emailRedirectTo:authRedirect}});if(error)throw error}
+export async function setNewPassword(password){const {data,error}=await client.auth.updateUser({password});if(error)throw error;return data.user}
 // Üyeliksiz yardım: kişi hiçbir şey yazmadan misafir olarak tanınır (Supabase anonim giriş)
 export async function guestUser(){const {data,error}=await client.auth.signInAnonymously();if(error)throw error;return data.user}
 // Anlık bildirim aboneliğini kaydet (aynı cihaz tekrar kaydolursa güncellenir)

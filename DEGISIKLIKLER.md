@@ -69,3 +69,8 @@
 - Uygulama adı PAWLO'dan Pati Buldum'a, teknik kimlik `app.pawlo.mobile`'dan `com.tobustudios.patibuldum`'a geçti (Android ve iOS). Geliştirici: TOBU Studios.
 - Eski test sürümü telefonda ayrı uygulama olarak kalır; silinmelidir.
 - `PAWLO_*` GitHub gizli anahtar adları ve veritabanının iç adı aynı kaldı; kullanıcı görmez.
+
+## 24 Aralık 2026 · Şifre yenileme ve doğrulama e-postası
+- Girişte "Şifremi unuttum"; e-postadaki bağlantı web sitesinde yeni şifre ekranını açar.
+- Üyelikten sonra "E-postanı doğrula" ekranı ve 60 saniye aralıklı "Yeniden gönder".
+- E-posta bağlantıları artık GitHub Pages adresine gelir. Supabase → Authentication → URL Configuration'da Site URL ve Redirect URLs `https://burcuvic.github.io/pati-buldum/` olmalı.
