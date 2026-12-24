@@ -84,3 +84,7 @@
 - Emoji madalyalar yerine bronz, gümüş, altın pati rozetleri. İlan kartında koordinat yerine "Son iz: 3 saat önce".
 - Koyu temada görünmeyen yazılar düzeltildi. Gizlilik, koşullar ve hesap silme sayfaları uygulamayla aynı görünüme geçti.
 - Yeni uygulama simgesi (uyarlanabilir ve tek renkli sürümüyle) ve açılış görseli: `node scripts/brand-native.cjs`.
+
+## 24 Aralık 2026 · Anketi kazanan tasarıma dönüş
+- Görünüm, ankette kazanan 2 numaraya (Ufuktaki Düğme, v7) döndü. v8 ve v9 geri alındı; ad PATİZ olarak kaldı.
+- Koyu temada okunmayan yazıların düzeltmesi ve dar ekranda gizlilik tablosunun taşmaması korundu.
