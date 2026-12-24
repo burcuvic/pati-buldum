@@ -77,3 +77,10 @@
 
 ## 24 Aralık 2026 · Yeni ad: PATİZ
 - Uygulama adı Pati Buldum'dan PATİZ'e, teknik kimlik `com.tobustudios.patiz`'e geçti (Android ve iOS). Eski test sürümü telefondan silinmelidir.
+
+## 24 Aralık 2026 · v8 PATİZ tasarımı
+- Yeni logo: PATİ ve İZ ortadaki "İ"de birleşir, İ'nin noktası patidir. Slogan: "Her pati iz bırakır."
+- Pati izi ortak motif oldu: zemin, açılıştaki tepe, bekleme ekranları, "nasıl işler" adımları, yol haritası ve zaman çizelgesi.
+- Emoji madalyalar yerine bronz, gümüş, altın pati rozetleri. İlan kartında koordinat yerine "Son iz: 3 saat önce".
+- Koyu temada görünmeyen yazılar düzeltildi. Gizlilik, koşullar ve hesap silme sayfaları uygulamayla aynı görünüme geçti.
+- Yeni uygulama simgesi (uyarlanabilir ve tek renkli sürümüyle) ve açılış görseli: `node scripts/brand-native.cjs`.
