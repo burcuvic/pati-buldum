@@ -995,3 +995,5 @@ h1,h2,h3,.wordmark,.found-cta-text b,.page-title,.pet-heading h3,.home-tile b{fo
 /* harita zemini (OpenFreeMap) */
 .leaflet-gl-layer.maplibregl-map{position:absolute}.leaflet-gl-layer .maplibregl-canvas{position:absolute;left:0;top:0}
 .check-row a{color:var(--purple)}[data-theme=dark] .check-row a{color:#d9c2ff}
+
+.text-link{display:block;min-height:44px;margin:-6px 0 8px;padding:6px 2px;border:0;background:none;color:var(--purple);font-weight:700;font-size:.92rem;text-decoration:underline;text-underline-offset:3px}[data-theme=dark] .text-link{color:#d9c2ff}
