@@ -1,4 +1,4 @@
-# Pati Buldum · Google Play başvuru paketi
+# PATİZ · Google Play başvuru paketi
 
 Bu dosyadaki metinleri Play Console'daki alanlara kopyalayın. **Şifre veya anahtar bu depoya yazılmaz; depo herkese açıktır.**
 
@@ -6,19 +6,19 @@ Bu dosyadaki metinleri Play Console'daki alanlara kopyalayın. **Şifre veya ana
 1. https://play.google.com/console/signup adresinde hesap açın (tek seferlik 25 $, kimlik doğrulaması istenir).
 2. `src/pages/gizlilik.html` içindeki sarı alanları doldurun: ad/unvan, adres, destek e-postası. Dolmadan Play paketi derlenmez.
 3. İmza anahtarını oluşturup GitHub'a ekleyin (aşağıda).
-4. GitHub → Actions → "Pati Buldum Play paketi (imzalı AAB)" → Run workflow → dal: `pawlo-v3`. Çıkan `.aab` dosyasını indirin.
+4. GitHub → Actions → "PATİZ Play paketi (imzalı AAB)" → Run workflow → dal: `pawlo-v3`. Çıkan `.aab` dosyasını indirin.
 5. Play Console → Uygulama oluştur → Türkçe, Uygulama, Ücretsiz. Aşağıdaki metin ve formları girin.
 6. Test → Kapalı test: `.aab` dosyasını yükleyin, en az 12 kişinin Gmail adresini ekleyin. 14 gün kesintisiz testte kalsınlar.
 7. 14 gün sonra "Üretim erişimi için başvur".
 
 ## Mağaza metni
-**Uygulama adı (en çok 30):** Pati Buldum: Kayıp Kedi Köpek
+**Uygulama adı (en çok 30):** PATİZ: Kayıp Kedi ve Köpek
 
 **Kısa açıklama (en çok 80):** Kayıp bir dost mu gördün? Fotoğrafını çek, konumunu bildir, yuvasına dönsün.
 
 **Tam açıklama:**
 
-Sokakta kayıp olabilecek bir kedi ya da köpek mi gördün? Pati Buldum ile fotoğrafını çek, benzer kayıp ilanlarına bak ve gördüğün yeri ilan sahibine bildir.
+Sokakta kayıp olabilecek bir kedi ya da köpek mi gördün? PATİZ ile fotoğrafını çek, benzer kayıp ilanlarına bak ve gördüğün yeri ilan sahibine bildir.
 
 GÖRDÜYSEN
 • BULDUM'a dokun, fotoğraf çek ya da galeriden seç

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Pati Buldum</string>
-    <string name="title_activity_main">Pati Buldum</string>
-    <string name="package_name">com.tobustudios.patibuldum</string>
-    <string name="custom_url_scheme">com.tobustudios.patibuldum</string>
+    <string name="app_name">PATİZ</string>
+    <string name="title_activity_main">PATİZ</string>
+    <string name="package_name">com.tobustudios.patiz</string>
+    <string name="custom_url_scheme">com.tobustudios.patiz</string>
 </resources>

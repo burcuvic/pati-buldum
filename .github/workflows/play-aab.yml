@@ -1,5 +1,5 @@
-name: Pati Buldum Play paketi (imzalı AAB)
-# Yalnızca elle çalışır: Actions > "Pati Buldum Play paketi" > Run workflow.
+name: PATİZ Play paketi (imzalı AAB)
+# Yalnızca elle çalışır: Actions > "PATİZ Play paketi" > Run workflow.
 # Gerekli GitHub Secrets (Settings > Secrets and variables > Actions):
 #   PAWLO_UPLOAD_KEYSTORE_B64  : yükleme anahtarı dosyasının (upload.jks) base64 hâli
 #   PAWLO_KEYSTORE_PASSWORD    : anahtar deposu şifresi
@@ -75,6 +75,6 @@ jobs:
       - name: AAB'yi yükle (Actions sayfasından indirilir)
         uses: actions/upload-artifact@v4
         with:
-          name: PatiBuldum-${{ inputs.version_name }}-${{ github.run_number }}-aab
+          name: Patiz-${{ inputs.version_name }}-${{ github.run_number }}-aab
           path: android/app/build/outputs/bundle/release/app-release.aab
           retention-days: 30

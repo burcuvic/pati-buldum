@@ -74,3 +74,6 @@
 - Girişte "Şifremi unuttum"; e-postadaki bağlantı web sitesinde yeni şifre ekranını açar.
 - Üyelikten sonra "E-postanı doğrula" ekranı ve 60 saniye aralıklı "Yeniden gönder".
 - E-posta bağlantıları artık GitHub Pages adresine gelir. Supabase → Authentication → URL Configuration'da Site URL ve Redirect URLs `https://burcuvic.github.io/pati-buldum/` olmalı.
+
+## 24 Aralık 2026 · Yeni ad: PATİZ
+- Uygulama adı Pati Buldum'dan PATİZ'e, teknik kimlik `com.tobustudios.patiz`'e geçti (Android ve iOS). Eski test sürümü telefondan silinmelidir.

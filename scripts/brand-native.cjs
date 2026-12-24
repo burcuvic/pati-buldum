@@ -10,5 +10,5 @@ const sharp=require(require.resolve('sharp',{paths:[process.env.CODEX_PRIMARY_RU
  const splash=Buffer.from('<svg width="2732" height="2732" xmlns="http://www.w3.org/2000/svg"><rect width="2732" height="2732" fill="#5b2ca8"/><image href="data:image/svg+xml;base64,'+svg.toString('base64')+'" x="960" y="960" width="812" height="812"/></svg>');
  const splashFiles=[...files('android/app/src/main/res'),...files('ios/App/App/Assets.xcassets/Splash.imageset')].filter(f=>/splash.*\.png$/.test(f));
  for(const f of splashFiles){const m=await sharp(f).metadata();await sharp(splash).resize(m.width,m.height,{fit:'cover'}).png().toFile(f+'.tmp');fs.renameSync(f+'.tmp',f)}
- console.log('Pati Buldum native icons and splash assets generated.');
+ console.log('PATİZ native icons and splash assets generated.');
 })().catch(e=>{console.error(e);process.exit(1)});
