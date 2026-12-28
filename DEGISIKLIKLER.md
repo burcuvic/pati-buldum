@@ -93,3 +93,4 @@
 - Üyelikte tek kutu Kullanım Koşulları içindir; aydınlatma metni onay istemeden gösterilir, sunulduğu tarih ve sürüm kaydedilir.
 - Gizlilik metninden "açık rıza" dayanağı çıkarıldı; toplama yöntemi ve aydınlatma kaydı eklendi.
 - Bekleyen aktarım notu kaldırıldı. Standart sözleşme imzalanmadan sayfaya sözleşmeden söz eden cümle eklenmemeli (avukat görüşü).
+- Avukatın 28 Aralık metni sayfaya işlendi. Alınmayanlar: "ilan açıklaması" (uygulamada yok), EXIF (fotoğraf yüklenmeden önce yeniden üretildiği için kalmıyor), sözleşmeden söz eden aktarım cümlesi (henüz imzalanmadı), açık tebligat adresi (karar bekliyor).
