@@ -88,3 +88,8 @@
 ## 24 Aralık 2026 · Anketi kazanan tasarıma dönüş
 - Görünüm, ankette kazanan 2 numaraya (Ufuktaki Düğme, v7) döndü. v8 ve v9 geri alındı; ad PATİZ olarak kaldı.
 - Koyu temada okunmayan yazıların düzeltmesi ve dar ekranda gizlilik tablosunun taşmaması korundu.
+
+## 28 Aralık 2026 · Avukat görüşüne göre KVKK düzeltmeleri
+- Üyelikte Kullanım Koşulları kabulü ile aydınlatma metni onayı ayrı kutular oldu; metnin sunulduğu tarih ve sürüm kaydediliyor.
+- Gizlilik metninden "açık rıza" dayanağı çıkarıldı; toplama yöntemi ve aydınlatma kaydı eklendi.
+- Yurt dışı aktarım cümlesi, standart sözleşme imzalanana kadar eklenmeyecek (play-aab.yml bu yüzden durur).
