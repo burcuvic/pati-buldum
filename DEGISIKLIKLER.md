@@ -94,3 +94,11 @@
 - Gizlilik metninden "açık rıza" dayanağı çıkarıldı; toplama yöntemi ve aydınlatma kaydı eklendi.
 - Bekleyen aktarım notu kaldırıldı. Standart sözleşme imzalanmadan sayfaya sözleşmeden söz eden cümle eklenmemeli (avukat görüşü).
 - Avukatın 28 Aralık metni sayfaya işlendi. Alınmayanlar: "ilan açıklaması" (uygulamada yok), EXIF (fotoğraf yüklenmeden önce yeniden üretildiği için kalmıyor), sözleşmeden söz eden aktarım cümlesi (henüz imzalanmadı), açık tebligat adresi (karar bekliyor).
+
+## 29 Aralık 2026 · Eşleştirme ve ilan sahibi onayı
+- Fotoğrafta kedi ya da köpek yoksa (çanta gibi) hiçbir ilan gösterilmez. Ölçüm: 225 eşya, manzara ve insan fotoğrafının 0'ı hayvan sanıldı; 150 kedi/köpek fotoğrafının 149'u tanındı.
+- Benzerlik yalnızca hayvanın olduğu bölgeye bakar ve 0,55 eşiğini geçmeyen ilan gösterilmez. Farklı cinsten hayvanların yaklaşık %6'sı bu eşiği geçer; aynı dost farklı açıdan çekilince altında kalabilir. Bu yüzden galeri yolu ve sahip onayı var.
+- Benzeyen yoksa "Şu an bu dostu arayan yok"; galeri yalnızca kullanıcı açarsa görünür.
+- "Sahibine sor: bu mu?": sahibi onaylayana kadar bildirim haritada görünmez ve rozet sayısı artmaz.
+- İlan sahibi ve bildiren farklı mesaj alır, farklı ekrana gider.
+- Veritabanı eki: backend/migrations/2026-12-29_sahip_onayi.sql. Uygulama yayınlanmadan ÖNCE çalıştırılmalı.

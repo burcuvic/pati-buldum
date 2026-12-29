@@ -1003,3 +1003,15 @@ h1,h2,h3,.wordmark,.found-cta-text b,.page-title,.pet-heading h3,.home-tile b{fo
 .drawer .icon-button{background:#fff;color:#24103f}
 [data-theme=dark] .segmented{border-color:#6a5a9a}
 .screen:focus,.screen:focus-visible{outline:none}
+
+/* Eşleştirme ve ilan sahibi onayı */
+.scan-ring.still::before,.scan-ring.still::after{animation:none}
+.ask-strip{display:flex;gap:12px;align-items:center;margin:14px 0;padding:10px;border:1px solid var(--line);border-radius:16px;background:var(--card,transparent)}
+.ask-strip img{width:72px;height:72px;flex:none;object-fit:cover;border-radius:12px}
+.ask-strip p{margin:0;display:grid;gap:2px;font-size:.9rem;line-height:1.4}
+.pet-card+.button{margin:-4px 0 20px}
+.review-photo{margin:14px 0;min-height:120px;display:grid;place-items:center}
+.review-photo img{display:block;width:100%;max-height:60vh;object-fit:contain;border-radius:18px}
+.icon-button{position:relative}
+.news-dot{position:absolute;top:-5px;right:-5px;width:14px;height:14px;border-radius:50%;background:#d6336c;border:2px solid #fff}
+.muted+.button{margin-top:14px}

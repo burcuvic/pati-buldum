@@ -18,7 +18,7 @@ Bu dosyadaki metinleri Play Console'daki alanlara kopyalayın. **Şifre veya ana
 
 **Tam açıklama:**
 
-Sokakta kayıp olabilecek bir kedi ya da köpek mi gördün? PATİZ ile fotoğrafını çek, benzer kayıp ilanlarına bak ve gördüğün yeri ilan sahibine bildir.
+Sokakta kayıp olabilecek bir kedi ya da köpek mi gördün? PATİZ ile fotoğrafını çek, benzeyen kayıp ilanı varsa sahibine “bu mu?” diye sor.
 
 GÖRDÜYSEN
 • BULDUM'a dokun, fotoğraf çek ya da galeriden seç
@@ -100,7 +100,9 @@ GitHub → depo → Settings → Secrets and variables → Actions → New repos
 ## Yayından önce elle denenecekler
 - [ ] Gerçek e-postayla üyelik: doğrulama e-postası geliyor mu? Gelmiyorsa Supabase → Authentication → SMTP.
 - [ ] Android telefonda kamera, galeri, konum ve harita
-- [ ] İki hesapla: ilan → görülme → sahibine uygulama içi bildirim → hesap silme
+- [ ] Çanta gibi bir eşya çek: hiçbir ilan çıkmamalı
+- [ ] İki hesapla: ilan → “Sahibine sor” → sahibi “Evet” der → harita ve bildirene haber; ayrıca “Hayır” → haritada görünmez
+- [ ] Hesap silme
 - [ ] "Vanilya / Deneme" ilanını silme veya kapatma
 - [ ] Supabase ücretli plan kararı (ücretsiz planda proje duraklayabilir)
 - [ ] Gizlilik ve kullanım metinlerinin hukukçu kontrolü (KVKK yurt dışı aktarımı dahil)
